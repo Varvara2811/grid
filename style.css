@@ -2,7 +2,8 @@
     width: 100%;
     outline: 1px solid red;
     margin: 0 auto;
-    padding: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
 }
 body{
     line-height: normal;
@@ -31,4 +32,24 @@ gap: 30px;
 .gallery{
 display: grid;
 grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+.card-featured{
+grid-column: span 2;
+height: 450px;
+}
+.card-img{
+ height: 450px;
+}
+.footer{
+    display: flex;
+}
+.footer-list{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.contact-link{
+    color: palevioletred;
+    margin: 0 auto;
 }
